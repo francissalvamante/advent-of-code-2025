@@ -15,6 +15,7 @@ Advent of Code is an annual coding event with daily programming puzzles througho
 | 3   | ✅     | ✅     | JavaScript |
 | 4   | ✅     | ✅     | C++        |
 | 5   | ✅     | ✅     | JavaScript |
+| 6   | ✅     | ✅     | JavaScript |
 
 ## Running the Solutions
 
@@ -37,28 +38,6 @@ Compile and run:
 ```bash
 cd day-X && g++ part-Y.cpp -o part-Y
 ./day-X-part-Y < input.txt
-```
-
-## Repository Structure
-
-```
-advent-of-code/
-├── day-1
-├──── part-1.cpp
-├──── part-2.cpp
-├── day-2
-├──── part-1.cpp
-├──── part-2.cpp
-├── day-3
-├──── part-1.cpp
-├──── part-2.cpp
-├── day-4
-├──── part-1.cpp
-├──── part-2.cpp
-├── day-5
-├──── part-1.js
-├──── part-2.js
-└── README.md
 ```
 
 ## Notes
