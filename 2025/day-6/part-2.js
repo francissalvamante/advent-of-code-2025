@@ -4,7 +4,6 @@ process.stdin.on("data", (chunk) => {
 });
 
 function computeCephalopodMath(input) {
-  // Split input into lines
   const lines = input
     .trim()
     .split("\r\n")
@@ -18,7 +17,6 @@ function computeCephalopodMath(input) {
   let blockStart = 0;
 
   for (let col = 0; col <= numCols; col++) {
-    const isEmpty = col === numCols || lines.some((row) => row[col] !== " ");
     if (col === numCols || lines.every((row) => row[col] === " ")) {
       if (inBlock) {
         blocks.push([blockStart, col - 1]);
